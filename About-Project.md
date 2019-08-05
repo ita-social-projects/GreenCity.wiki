@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwi3h7n0juzjAhXuwsQBHauyB3wQjRx6BAgBEAU&url=https%3A%2F%2Fwww.ebrd.com%2Fnews%2F2017%2Febrd-and-global-cities-group-scale-up-green-urban-financing.html&psig=AOvVaw37_hpAosaf2hZ3NvSkarQ4&ust=1565107753898428)Welcome to the GreenCity wiki!
+![](https://www.bu.edu/cas/magazine/spring17/green-city/banner-green-city.jpg)
