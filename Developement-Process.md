@@ -1,4 +1,4 @@
-[Work with repo]()
+[Work with repo](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/_new)
 
 [Test Automation Strategy]()
 
