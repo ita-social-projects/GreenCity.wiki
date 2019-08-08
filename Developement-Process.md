@@ -2,4 +2,4 @@
 
 [Test Automation Strategy](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Test-Automation-Strategy)
 
-[Unit Testing Conventions]()
+[Unit Testing Conventions](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Unit-Testing-Conventions)
