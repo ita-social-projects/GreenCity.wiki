@@ -1,7 +1,5 @@
 # Test Automation Strategy
 
-***
-
 This page describes our approach to test automation. Main questions we are trying to address here:
 
     What tests to write?
@@ -14,20 +12,16 @@ Main driver to big investment of time in test automation as we don't have dedica
 
 # Test effort break down
 
-***
-
 ## Unit tests
 
 We use unit tests to cover core business logic with all possible scenarios in isolation from external systems to shorten feedback loop.
 
 We fully cover all areas in Domain logic and Angular components. TDD approach is highly recommended here.
 
-**Integration tests
+## Integration tests
 
 
 # Specification-based tests
-
-***
 
 We use BDD approach (using SpecFlow) to write specifications against Services/Domain layer with real dependencies underneath. This will help to make sure that data store and external dependencies interaction works as expected.
 
