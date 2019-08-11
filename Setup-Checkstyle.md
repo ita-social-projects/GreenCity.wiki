@@ -1,4 +1,3 @@
-# Setup Checkstyle
 The difference between our custom configuration and google-checks is an identity size, which in google version is 2, in our – 4.
 
 If you use **Inteliij IDEA** I will explain what you need to do.
