@@ -1,5 +1,3 @@
-## Setup CheckStyle to your IDE
-
 **If you use IntelliJ IDEA follow steps:**
 
 1) Download Checkstyle plugin for your IDE. Go to - Other Settings/Checkstyle.
