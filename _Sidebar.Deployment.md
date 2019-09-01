@@ -1,5 +1,5 @@
 For deployment ...
 1.[Home](https://github.com/<Username>/<Project Name>/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
++ [Definition of Done](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Definition-of-Done)
++ [Developement Process](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
++ [Deployment Process](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
