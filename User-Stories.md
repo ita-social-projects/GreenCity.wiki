@@ -1,1 +1,1 @@
-+ [Access application with a map and sidebar list](#20)
++ [Access application with a map and sidebar list #20](https://github.com/SoftServe-Social-Projects/GreenCity/issues/20)
