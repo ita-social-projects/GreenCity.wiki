@@ -7,6 +7,8 @@ There two property files :
 * application-prod.properties - configuration for server.
 
 `logging.level.root=info
+
 logging.level.greencity.exception.CustomExceptionHandler=trace
+
 logging.pattern.console=%d{"yyyy/MM/dd HH:mm:ss,SSS"} %magenta([%thread]) %highlight(%-5level) %M\\(%F:%L\\) - %msg%n
 `
