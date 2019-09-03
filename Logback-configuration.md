@@ -20,6 +20,7 @@ There are two property files :
 `logging.pattern.console=%d{"yyyy/MM/dd HH:mm:ss,SSS"} %magenta([%thread]) %highlight(%-5level) %M\\(%F:%L\\) - %msg%n`
 
 This configuration writes logs for all app by log level info (logging.level.root=info) and writes logs into console.  
+
 CustomExceptionHandler.class log by log level trace, for output full stack trace into log.
 
 Some explanations of what each command does (logging.pattern) :
