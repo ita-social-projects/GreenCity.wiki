@@ -12,3 +12,4 @@
 + [Search for entry by name #59](https://github.com/SoftServe-Social-Projects/GreenCity/issues/59)
 + [Sign in the application #66](https://github.com/SoftServe-Social-Projects/GreenCity/issues/66)
 + [Editing existent place in the list as Admin #91](https://github.com/SoftServe-Social-Projects/GreenCity/issues/91)
++ [Deletion of existent place in the list as Admin #112](https://github.com/SoftServe-Social-Projects/GreenCity/issues/112)
