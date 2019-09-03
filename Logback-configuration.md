@@ -6,7 +6,7 @@ There are two property files :
 * application-dev.properties - configuration for developer;
 * application-prod.properties - configuration for server.
 
-The available logging levels in Logback are:  
+### The available logging levels in Logback are:  
 * OFF (output no logs)
 * ERROR
 * WARN
