@@ -21,7 +21,7 @@ There are two property files :
 
 This configuration writes logs for all app by log level info (logging.level.root=info) and writes logs into console.  
 
-CustomExceptionHandler.class log by log level trace, for output full stack trace into log.
+CustomExceptionHandler.class logging by log level trace, for output full stack trace into log.
 
 Some explanations of what each command does (logging.pattern) :
 * %d – outputs the time that the log message occurred in formats that SimpleDateFormat allows.
