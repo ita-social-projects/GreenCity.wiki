@@ -1,4 +1,4 @@
-# Spring Boot SLF4j Logback.
+## Spring Boot SLF4j Logback.
 
 Logback configuration is located in property files.
 
