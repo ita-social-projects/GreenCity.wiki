@@ -13,4 +13,6 @@ Go to Edit Configurations... of running project -> GreenCityApplication -> Menu 
 
 Also if you just want to check project you can use command: _mvn checkstyle:check_
 
+**IMPORTANT!** Always before creating PR to dev check project with checkstyle by running project or executing command: _mvn checkstyle:check_
+
 **P.S** If your comments symbols "//" plased at first column of line, and our checkstyle is not OK with that than go to: Settings -> Code Style -> Java -> and remove mark at "Line comment at first column".
