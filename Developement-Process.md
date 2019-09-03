@@ -6,3 +6,5 @@
 
 [Setup CheckStyle to your IDE](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Setup-CheckStyle-to-your-IDE)
 
+[Logback configuration](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Logback-configuration)
+
