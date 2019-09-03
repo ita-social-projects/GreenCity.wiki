@@ -5,3 +5,4 @@
 [Work with repo](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Work-with-repo)
 
 [Setup CheckStyle to your IDE](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Setup-CheckStyle-to-your-IDE)
+
