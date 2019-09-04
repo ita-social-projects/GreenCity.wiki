@@ -2,5 +2,6 @@
 
 [Story 1](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Story-1)
 
+Example for uloading file
 ![Picture](https://github.com/SoftServe-Social-Projects/GreenCity/blob/docs/images/picture.jpg)
 
