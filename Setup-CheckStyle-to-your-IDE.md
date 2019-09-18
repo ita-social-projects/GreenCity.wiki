@@ -23,4 +23,4 @@ Also if you just want to check project you can use command: _mvn checkstyle:chec
 * "blank line", 
 * "import all others imports"
 
-If your comments symbols "//" plased at first column of line, and our checkstyle is not OK with that than go to: Settings -> Code Style -> Java -> and remove mark at "Line comment at first column".
+If your comments symbols "//" plased at first column of line, and our checkstyle is not OK with that than go to: Settings -> Code Style -> Java -> Code Generation -> and remove mark at "Line comment at first column".
