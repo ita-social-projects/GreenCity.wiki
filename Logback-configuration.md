@@ -33,7 +33,7 @@ highlight() – sets the color of the output contained in the brackets depending
 * %M\\(%F:%L\\) - outputs the name of method and class, where log message occurred in.
 
 
-### application-dev.properties:
+### application-prod.properties:
 `logging.level.root=info`  
 `logging.level.greencity.exception.CustomExceptionHandler=trace`  
 `logging.path=logs`  
