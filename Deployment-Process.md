@@ -4,7 +4,7 @@
 3. Moving on to the Edit Configuration and add to Environment Variables: 
  - user(database user); 
  - passwordLiquibase(database password); 
- - email(your actual email, need for sending emails like verify, restore password etc.);
+ - email(need for sending emails like verify, restore password etc.);
  - password of email(password for email).
 4. Database will be created automatically by liquibase.
 5. Moving to te link: localhost:8080/swagger.ui/html
