@@ -2,10 +2,10 @@
 1. Clone link of project from GitHub.
 2. Open IntelliJ IDEA or other development environment and create new project: File - New - Project - Project from Version Control and paste link.
 3. Moving on to the Edit Configuration and add to Environment Variables: 
- - user; 
- - passwordLiquibase; 
- - email;
- - password of email.
+ - user(database user); 
+ - passwordLiquibase(database password); 
+ - email(your actual email, need for sending emails like verify, restore password etc.);
+ - password of email(password for email).
 4. Moving to te link: localhost:8080/swagger.ui/html
 
 ### For run GreenCityClient frontend project we need to:
