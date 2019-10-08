@@ -1,4 +1,4 @@
-There are three main branches: Release, PreRelease, Dev
+There are three main branches: Release(Master), PreRelease, Dev
 
 Each task should be implemented in separate branch. Name of branch should be the same as name of correspond task in Project
 
