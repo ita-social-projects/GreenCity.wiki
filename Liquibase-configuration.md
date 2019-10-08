@@ -4,7 +4,7 @@ Liquibase configuration is located in property files.
 
 Configurations for application-dev.properties:
 
-spring.liquibase.enabled=false
+spring.liquibase.enabled=true
 
 spring.liquibase.change-log=classpath:db/changelog/db.changelog-master.xml
 
