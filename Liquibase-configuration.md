@@ -2,7 +2,7 @@
 * application-dev.properties - configuration for developer;
 * application-prod.properties - configuration for server.
 
-Configurations for application-dev.properties:
+### Configurations for application-dev.properties:
 
 spring.liquibase.enabled=true
 
