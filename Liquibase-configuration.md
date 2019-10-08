@@ -1,0 +1,18 @@
+Liquibase configuration is located in property files.
+* application-dev.properties - configuration for developer;
+* application-prod.properties - configuration for server.
+
+spring.liquibase.enabled=false
+spring.liquibase.change-log=classpath:db/changelog/db.changelog-master.xml
+spring.liquibase.user=${user}
+spring.liquibase.password=${passwordLiquibase}
+spring.liquibase.url=jdbc:mysql://localhost:3306/GreenCity?createDatabaseIfNotExist=true&useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC
+
+Pom.xml file configurations:
+
+<plugin>
+      <groupId>org.liquibase</groupId>
+      <artifactId>liquibase-maven-plugin</artifactId>
+      <version>3.4.1</version>
+</plugin>
+           
