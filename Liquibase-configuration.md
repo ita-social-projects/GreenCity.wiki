@@ -3,6 +3,7 @@ Liquibase configuration is located in property files.
 * application-prod.properties - configuration for server.
 
 Configurations for application-dev.properties:
+
 spring.liquibase.enabled=false
 spring.liquibase.change-log=classpath:db/changelog/db.changelog-master.xml
 spring.liquibase.user=${user}
