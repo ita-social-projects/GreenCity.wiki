@@ -14,6 +14,13 @@ spring.liquibase.password=${passwordLiquibase}
 
 spring.liquibase.url=jdbc:mysql://localhost:3306/GreenCity? createDatabaseIfNotExist=true&useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC
 
+### Pom.xml
+            `<plugin>`
+                `<groupId>org.liquibase</groupId>`
+                `<artifactId>liquibase-maven-plugin</artifactId>`
+                `<version>3.4.1</version>`
+            `</plugin>`
+
 
 
 
