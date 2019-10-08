@@ -21,7 +21,9 @@
                 <artifactId>liquibase-maven-plugin</artifactId>
                 <version>3.4.1</version>
             </plugin>
-
+### More about liquibase
+* https://www.baeldung.com/liquibase-refactor-schema-of-java-app
+* https://www.liquibase.org/documentation/changeset.html
 
 
 
