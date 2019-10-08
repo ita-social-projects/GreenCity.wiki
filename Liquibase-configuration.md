@@ -1,4 +1,4 @@
-Liquibase configuration is located in property files.
+## Liquibase configuration is located in property files.
 * application-dev.properties - configuration for developer;
 * application-prod.properties - configuration for server.
 
