@@ -1,4 +1,4 @@
-## # For customizing firebase:
+## For customizing firebase:
 1. Moving on to the https://firebase.google.com/  and enter: "Get started" -> "Create project" and step by step you have to create your project.
 2. After that moving on to the Storage and enter "Start".
 3. Go to the Rules and change this code:
