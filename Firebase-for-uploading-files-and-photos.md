@@ -2,7 +2,7 @@
 1. Moving on to the https://firebase.google.com/  and enter: "Get started" -> "Create project" and step by step you have to create your project.
 2. After that moving on to the Storage and enter "Start".
 3. Go to the Rules and change this code:
-[1](https://firebasestorage.googleapis.com/v0/b/greencity-9bdb7.appspot.com/o/1.jpg?alt=media)
+[](https://firebasestorage.googleapis.com/v0/b/greencity-9bdb7.appspot.com/o/1.jpg?alt=media)
 4. Moving on to the Settings and chose the last one project(web) and step by step you have to register you project:
 [2](https://firebasestorage.googleapis.com/v0/b/greencity-9bdb7.appspot.com/o/2.jpg?alt=media)
 5. In Settings you can get you firebase configuration:
