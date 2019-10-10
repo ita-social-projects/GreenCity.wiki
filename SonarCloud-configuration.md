@@ -1,3 +1,4 @@
+### Travis CI setup
 First need to setup _“Travis CI”_ plugin on github project, please do next:
 1.	Find in github marketplace _“Travis CI”_ or go for link  https://github.com/marketplace/travis-ci.
 2.	Click on button  _“Set up a free trial”_ and choose _“Open Source”_ price (or another one) and click on button _“Install it for free”_
@@ -9,6 +10,7 @@ First need to setup _“Travis CI”_ plugin on github project, please do next:
 8.	Click _“Authorize travis-pro”_
 9.	On redirected page you should see name of your repository in list.
 
+### SonarCloud setup
 To setup SonarCloud plugin to github project, please do next:
 1.	Find in github marketplace _“SonarCloud Scan”_ plugin or go for link  https://github.com/marketplace/actions/sonarcloud-scan.
 2.	Click _“Use latest version”_
