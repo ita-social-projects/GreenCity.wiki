@@ -39,20 +39,20 @@ To setup SonarCloud plugin to github project, please do next:
             addons:  
                 sonarcloud:  
                     organization: "YOUR-ORGANIZATION"  
-            token:  
-                secure: "YOUR-TOKEN"
+                    token:  
+                        secure: "YOUR-TOKEN"
             
-jdk:  
-  \- oraclejdk8
+            jdk:  
+            - oraclejdk8
 
-script:   
-  \- mvn clean org.jacoco:jacoco-maven-plugin:prepare-agent install sonar:sonar -Dsonar.projectKey=YOUR-PROJECT-KEY -DskipTests=true
-###
+            script:   
+            - mvn clean org.jacoco:jacoco-maven-plugin:prepare-agent install sonar:sonar -Dsonar.projectKey=YOUR-PROJECT-KEY -DskipTests=true
+
 
 *If you want to run test on Travis CI, please delete  next string _“-DskipTests=true”_. But if at least one test fail,  Travis CI will build with error. 
 **How to get secure token will be described in next steps
 
 23.	Go to the link https://sonarcloud.io/account/security/  or press at header on the top right icon button and select _“My Account->Security” _
-24.	Input your login into InputForm with Text **“Enter Token Name”** and press button _“Generate”_. To see your login please go for the link https://sonarcloud.io/account 
+24.	Input your login into InputForm with Text _“Enter Token Name”_ and press button _“Generate”_. To see your login please go for the link https://sonarcloud.io/account 
 25.	Copy and insert obtained token to the _“.travis.yml”_ file to  the _“secure”_ field. 
 26.	Push changes to your branch and merge with dev. For all next pull requests with included _“.travis.yml”_ file, there will be result of Travis CI built in pull request on git and then in several minutes result of SonarCloud scanning. Bad result of build Travis CI (will be errors) means, that project can’t compile and you should fix bugs in your code. 
