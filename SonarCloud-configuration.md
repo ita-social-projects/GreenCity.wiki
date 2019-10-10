@@ -32,23 +32,23 @@ To setup SonarCloud plugin to github project, please do next:
 20.	Choose Maven
 21.	From point “b.Configure the scanner” copy “organization” and “Dsonar.projectKey” values  to the next step.
 22.	Create file “.travis.yml” in your project with next content:
-******************************************************************************
-language: java
-dist: trusty
+### .travis.yml
+            language: java
+            dist: trusty
 
-addons:  
-    sonarcloud:  
-        organization: "YOUR-ORGANIZATION"  
-        token:  
-            secure: "YOUR-TOKEN"
+            addons:  
+                sonarcloud:  
+                    organization: "YOUR-ORGANIZATION"  
+            token:  
+                secure: "YOUR-TOKEN"
             
 jdk:  
   \- oraclejdk8
 
 script:   
   \- mvn clean org.jacoco:jacoco-maven-plugin:prepare-agent install sonar:sonar -Dsonar.projectKey=YOUR-PROJECT-KEY -DskipTests=true
+###
 
-***
 *If you want to run test on Travis CI, please delete  next string _“-DskipTests=true”_. But if at least one test fail,  Travis CI will build with error. 
 **How to get secure token will be described in next steps
 
