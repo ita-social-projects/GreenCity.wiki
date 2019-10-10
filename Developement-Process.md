@@ -9,4 +9,5 @@
 [Logback configuration](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Logback-configuration)
 
 [Setup Liquibase configurations](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Liquibase-configuration)
+[SonarCloud configuration](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/SonarCloud-configuration)
 
