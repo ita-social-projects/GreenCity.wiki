@@ -52,6 +52,7 @@ To setup SonarCloud plugin to github project, please do next:
 
 
 *If you want to run test on Travis CI, please delete  next string _“-DskipTests=true”_. But if at least one test fail,  Travis CI will build with error. 
+
 **How to get secure token will be described in next steps
 
 23.	Go to the link https://sonarcloud.io/account/security/  or press at header on the top right icon button and select _“My Account->Security”_
