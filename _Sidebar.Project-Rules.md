@@ -2,4 +2,3 @@
 + [Definition of Done](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Definition-of-Done)
 + [Developement Process](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Developement-Process)
 + [Deployment Process](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Deployment-Process)
-+ [NOTES GreenCity](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/NOTES-GreenCity)
