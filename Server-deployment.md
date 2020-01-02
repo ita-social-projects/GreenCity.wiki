@@ -9,4 +9,4 @@
 * google.clientId('129513550972-ffqpdq6e5basbn9pcdvroqf20ffcg09f.apps.googleusercontent.com');
 
 4. Database will be created automatically by liquibase.
-5. Moving to the link: http://localhost:8080/swagger-ui.html#
+5. Moving to the link: http://localhost:8080/swagger-ui.html#/
