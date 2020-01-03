@@ -1,7 +1,6 @@
 **If you use IntelliJ IDEA follow steps:**
 
-1) Download Checkstyle plugin for your IDE or update it to latest version(e.g now it - 8.22). Go to - Other Settings/Checkstyle.
-Click on add configuration File -> Browse -> and choose configuration file in root of project - *checkstyle.xml* -> Ok. Also add description for this Checkstyle file, e.g. "GreenCity".
+1) Download Checkstyle plugin, **version 8.22**, for your IDE. Go to - Other Settings/Checkstyle. Click on add configuration File -> Browse -> and choose configuration file in root of project - `checkstyle.xml` -> OK. Also add a description for this Checkstyle file, e.g. "GreenCity".
 
 Click to activate this Configuration File -> Apply. 
 
@@ -11,7 +10,7 @@ Click to activate this Configuration File -> Apply.
 
 Go to Edit Configurations... of running project -> GreenCityApplication -> Menu on bottom of settings("Before launch") -> Plus -> "Run Maven Goal" -> Comand line : checkstyle:check -> OK -> OK 
 
-Also if you just want to check project you can use command: _mvn checkstyle:check_
+Also if you just want to check the project you can use command: _mvn checkstyle:check_
 
 **IMPORTANT!** Always before creating PR to dev check project with checkstyle by running project or executing command: _mvn checkstyle:check_
 
