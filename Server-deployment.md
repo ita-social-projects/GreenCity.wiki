@@ -6,7 +6,7 @@
 * passwordLiquibase(database password);
 * email(need for sending emails like verify, restore password etc.);
 * password of email(password for email);
-* google.clientId('129513550972-ffqpdq6e5basbn9pcdvroqf20ffcg09f.apps.googleusercontent.com');
+* google.clientId('your-google-client-id');
 
 4. Database will be created automatically by liquibase.
 5. Moving to the link: http://localhost:8080/swagger-ui.html#/
