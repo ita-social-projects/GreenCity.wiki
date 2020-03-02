@@ -1,5 +1,5 @@
 This page describes the steps required to deploy a GreenCity application to different Platform-as-a-Service systems.  
-#####**IMPORTANT!** DO NOT FORGET TO CHANGE THE PROFILE IN `application.properties`!!!
+##### **IMPORTANT!** DO NOT FORGET TO CHANGE THE PROFILE IN `application.properties`!!!
 
 ## Option 1: Heroku
 1. Create a file `Procfile` to your forked project that contains the needed configuration:  
