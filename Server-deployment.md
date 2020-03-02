@@ -11,7 +11,8 @@ This page describes the steps required to deploy a GreenCity application to diff
 `$ heroku git:remote -a YOUR_APP_NAME` 
 6. Go to Overview → Configure Add-ons → Find more add-ons → In search find `Heroku Postgres` and Install → Select your app to provision → Click “Provision Add-on”.
 7. Go to Settings → Reveal Config Vars and set your environment variables.
-8. If you are done, then with confidence you can to Heroku using a command: `$ git push heroku master`
+8. If you are done, then with confidence you can to Heroku using a command:  
+`$ git push heroku master`
 9. Hooray! You are all set!
 ## Option 2: Google Cloud Platform
 TODO: Will be soon…
