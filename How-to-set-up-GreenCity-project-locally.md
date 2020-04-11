@@ -188,13 +188,8 @@ You should create environmental variables that are defined in application-dev.pr
 
 If you are using IntelliJ IDEA go to Run / Edit Configurations / in Spring Boot drop down list select GreenCityApplication, then press on the ‘list’ button on the right end of Environment variables field. Below is the list of environment variables you need to update (fill in the Value fields). 
 
-
-
-
-
+![](https://*.jpg)
 Eventually you are ready to run the application.
 
-
-
-
+![](https://*.jpg)
 Eventually you are ready to run the application.
