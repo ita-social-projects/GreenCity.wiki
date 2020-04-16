@@ -79,7 +79,7 @@ Clone the front-end part of the project called GreenCityClient using the followi
 Check if you have node, npm and Angular CLI installed: run sequentially the following commands in the terminal:
 * `node -v`
 * `npm -v`
-* `ng version`
+* `ng version` (if it is not installed, run * `npm install @angular/cli`)
 
 In order to launch the compilation and start front-end part of the project run sequentially the following commands in the terminal:
 * `npm install`
