@@ -91,9 +91,9 @@ You should create environmental variables that are defined in `application-dev.p
 
 If you are using IntelliJ IDEA go to Run / Edit Configurations / in Spring Boot drop down list select GreenCityApplication, then press on the ‘list’ button on the right end of Environment variables field. Below is the list of environment variables you need to update (fill in the Value fields). 
 
-![](https://github.com/ita-social-projects/GreenCity/blob/master/docs-photos/pict1.png)
+![EditConfigurations](https://user-images.githubusercontent.com/52715377/79469321-b3089800-8008-11ea-8175-6e5a0d30dd47.png)
 
-![](https://github.com/ita-social-projects/GreenCity/blob/master/docs-photos/pict2.png)
+![EnvironmentalVariables](https://user-images.githubusercontent.com/52715377/79469336-b69c1f00-8008-11ea-9fb9-312f90f6bcca.png)
 
 Eventually you are ready to run the application.
 
