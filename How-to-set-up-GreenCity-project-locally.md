@@ -33,6 +33,7 @@ In order to launch the compilation and start front-end part of the project run s
 Clone the back-end part of the project called GreenCity using the following URL `https://github.com/ita-social-projects/GreenCity.git`
 
 **Configuring dependencies / setting up the environment variable file**
+
 You should create environmental variables that are defined in `application-dev.properties`.
 
 If you are using IntelliJ IDEA go to Run / Edit Configurations / in Spring Boot drop down list select GreenCityApplication, then press on the ‘list’ button on the right end of Environment variables field. Below is the list of environment variables you need to update (fill in the Value fields). 
@@ -41,9 +42,10 @@ If you are using IntelliJ IDEA go to Run / Edit Configurations / in Spring Boot 
 
 ![EnvironmentalVariables](https://user-images.githubusercontent.com/52715377/79469336-b69c1f00-8008-11ea-9fb9-312f90f6bcca.png)
 
-Note, that you need to have .json file locally with credentials to Cloud Storage platform, path to this file should be  indicated as a a value of GOOGLE_APPLICATION_CREDENTIALS variable in environment variables.
+Note, that you need to have .json file locally with credentials to the Cloud Storage platform, path to this file should be  indicated as a value for GOOGLE_APPLICATION_CREDENTIALS variable in environment variables.
 
-**Setup CheckStyle to your IDE**
-In order to ensure that your code adheres to a configurable set of rules adopted on GreenCity project, please follow the guideline [Arbitrary Link Text](Setup CheckStyle to your IDE)
+**Setting up CheckStyle**
+
+In order to ensure that your code adheres to a configurable set of rules adopted on GreenCity project, please follow the guideline [Setup CheckStyle to your IDE](https://github.com/ita-social-projects/GreenCity/wiki/Setup-CheckStyle-to-your-IDE)
 
 Eventually you are ready to run the application.
