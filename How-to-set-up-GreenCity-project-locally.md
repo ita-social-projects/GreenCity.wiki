@@ -17,24 +17,9 @@ Once you have the prerequisites installed, you need to prepare your development 
 
 * Install **RabbitMQ** `https://www.rabbitmq.com/install-windows.html`
 
-## Clone your copy of GreenCity
-'Cloning' is where you download a copy of a repository from a  remote  location that is either owned by you or by someone else. In your case, this remote location is your  fork of GreenCity's repository that should be available at 
-`https://github.com/YOUR_USER_NAME/GreenCity.`
-
-Run these commands on your local machine:
-
-1. Open a Terminal / Command Prompt / Shell in your projects directory i.e.: /yourprojectsdirectory/
-2. Clone your fork of GreenCity, replacing YOUR_USER_NAME with your GitHub Username
-
-`git clone --depth=1 https://github.com/YOUR_USER_NAME/ GreenCity.git`
-
-This will download the entire GreenCity repository to your projects directory.
-
-Note: `--depth=1` creates a shallow clone of your fork, with only the most recent history/commit.
-
 ## Running GreenCity locally on your machine
 ### Front-end 
-Clone the front-end part of the project called GreenCityClient using the following `URL https://github.com/ita-social-projects/GreenCityClient.git`
+Clone the front-end part of the project called GreenCityClient using the following URL `https://github.com/ita-social-projects/GreenCityClient.git`
 Check if you have node, npm and Angular CLI installed: run sequentially the following commands in the terminal:
 * `node -v`
 * `npm -v`
@@ -45,6 +30,7 @@ In order to launch the compilation and start front-end part of the project run s
 * `ng serve`
 
 ### Back-end
+Clone the back-end part of the project called GreenCity using the following URL `https://github.com/ita-social-projects/GreenCity.git`
 **Configuring dependencies / setting up the environment variable file**
 You should create environmental variables that are defined in `application-dev.properties`.
 
