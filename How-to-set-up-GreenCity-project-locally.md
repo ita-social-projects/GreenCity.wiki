@@ -9,7 +9,7 @@ Once you have the prerequisites installed, you need to prepare your development 
 * Verify if you are using **Java 8** (newer versions of Java might cause malfunctioning in unit tests).
 * Install **Node.js** `https://nodejs.org/uk/download/`
 * Install **PostgreSQL 9.5** or higher `https://www.postgresql.org/download/`
-* Open SQL Shell press and in order to create new **greencity** database enter the command 
+* Open SQL Shell and in order to create new **greencity** database enter the command 
 
 `CREATE DATABASE greencity;`
 
