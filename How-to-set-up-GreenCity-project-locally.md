@@ -15,7 +15,6 @@ Once you have the prerequisites installed, you need to prepare your development 
 
 **N.B.!** The password does not show up in the terminal when you type it, but that is for security reasons. Just try typing your password out, and hitting enter.
 
-* Install **liquibase** `https://download.liquibase.org/`
 * Install **RabbitMQ** `https://www.rabbitmq.com/install-windows.html`
 
 ## Clone your copy of GreenCity
