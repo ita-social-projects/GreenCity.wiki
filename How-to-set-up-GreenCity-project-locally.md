@@ -6,9 +6,9 @@ For some of the contribution workflows, you need to have GreenCity running local
 
 * Install **Git** or your favorite Git client, if you haven't already. Update to the latest version; the version that came bundled with your OS may be outdated.
 * Verify if you are using **Java 8** (newer versions of Java might cause malfunctioning in unit tests).
-* Install **Node.js** `https://nodejs.org/uk/download/`
-* Install **RabbitMQ** `https://www.rabbitmq.com/install-windows.html`
-* Install **PostgreSQL 9.5** or higher `https://www.postgresql.org/download/`
+* Install **Node.js** https://nodejs.org/uk/download/
+* Install **RabbitMQ** https://www.rabbitmq.com/install-windows.html
+* Install **PostgreSQL 9.5** or higher https://www.postgresql.org/download/
 * Open SQL Shell and in order to create new **greencity** database enter the command 
 
 `CREATE DATABASE greencity;`
@@ -19,7 +19,7 @@ For some of the contribution workflows, you need to have GreenCity running local
 Once you have the prerequisites installed, you need to prepare your development environment. This is common for many development workflows, and you will only need to do this once. Follow these steps to get your development environment ready.
 
 ### Front-end 
-Clone the front-end part of the project called GreenCityClient using the following URL `https://github.com/ita-social-projects/GreenCityClient.git`
+Clone the front-end part of the project called GreenCityClient using the following URL https://github.com/ita-social-projects/GreenCityClient.git
 Check if you have node, npm and Angular CLI installed: run sequentially the following commands in the terminal:
 * `node -v`
 * `npm -v`
@@ -30,7 +30,7 @@ In order to launch the compilation and start front-end part of the project run s
 * `ng serve`
 
 ### Back-end
-Clone the back-end part of the project called GreenCity using the following URL `https://github.com/ita-social-projects/GreenCity.git`
+Clone the back-end part of the project called GreenCity using the following URL https://github.com/ita-social-projects/GreenCity.git
 
 **Configuring dependencies / setting up the environment variable file**
 
@@ -46,6 +46,6 @@ Note, that you need to have .json file locally with credentials to the Cloud Sto
 
 **Setting up CheckStyle**
 
-In order to ensure that your code adheres to a configurable set of rules adopted on GreenCity project, please follow the guideline [Setup CheckStyle to your IDE](https://github.com/ita-social-projects/GreenCity/wiki/Setup-CheckStyle-to-your-IDE)
+In order to ensure that your code adheres to a configurable set of rules adopted on GreenCity project, please [Setup CheckStyle to your IDE](https://github.com/ita-social-projects/GreenCity/wiki/Setup-CheckStyle-to-your-IDE).
 
 Eventually you are ready to run the application.
