@@ -2,21 +2,6 @@ Follow these guidelines for setting up GreenCity locally on your system. This is
 
 For some of the contribution workflows, you need to have GreenCity running locally. For example, previewing coding challenges or debugging and fixing bugs in the codebase.
 
-## Fork the repository on GitHub
-'Forking' is a step where you get your own copy of GreenCity main repository (a.k.a repo) on GitHub.
-
-This is essential, as it allows you to work on your own copy of GreenCity on GitHub, or to download (clone) your repository to work on locally. Later, you will be able to request changes to be pulled into the main repository from your fork via a pull request (PR).
-
-ProTip: The main repository at 
-`https://github.com/ita-social-projects/GreenCity` 
-is often referred to as the upstream repository. 
-Your fork at `https://github.com/YOUR_USER_NAME/GreenCity` is often referred to as the origin repository.
-
-Follow these steps to fork the `https://github.com/ita-social-projects/GreenCity` repository:
-1. Go to the GreenCity repository on GitHub: `https://github.com/ita-social-projects/GreenCity/tree/dev`
-2. Click the "**Fork**" Button in the upper right-hand corner of the interface
-3. After the repository has been forked, you will be taken to your copy of the  GreenCity repository at `https://github.com/YOUR_USER_NAME/GreenCity`
-
 ## Preparing the development environment
 Once you have the prerequisites installed, you need to prepare your development environment. This is common for many development workflows, and you will only need to do this once. Follow these steps to get your development environment ready:
 
