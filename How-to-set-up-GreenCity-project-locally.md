@@ -7,7 +7,7 @@ Once you have the prerequisites installed, you need to prepare your development 
 
 * Install **Git** or your favorite Git client, if you haven't already. Update to the latest version; the version that came bundled with your OS may be outdated.
 * Verify if you are using **Java 8** (newer versions of Java might cause malfunctioning in unit tests).
-* Install **Node.js** `https://nodejs.org/uk/download/`
+* Install **Node.js** [Link Text]https://nodejs.org/uk/download/
 * Install **PostgreSQL 9.5** or higher `https://www.postgresql.org/download/`
 * Open SQL Shell and in order to create new **greencity** database enter the command 
 
