@@ -32,31 +32,6 @@ This will download the entire GreenCity repository to your projects directory.
 
 Note: `--depth=1` creates a shallow clone of your fork, with only the most recent history/commit.
 
-## Setup an upstream to the main repository
-Now that you have downloaded a copy of your fork, you will need to set up an upstream.
-
-As mentioned earlier, the main repository at `https://github.com/ita-social-projects/GreenCity` is often referred to as the upstream repository. Your fork at `https://github.com/YOUR_USER_NAME/GreenCity` is often referred to as the origin repository.
-You need a reference from your local clone to the `upstream` repository in addition to the `origin` repository. This is so that you can sync changes from the main repository without the requirement of forking and cloning repeatedly.
-
-1. Change directory to the new GreenCity directory:
-
-`cd GreenCity`
-
-2. Add a remote reference to the main GreenCity repository:
-
-`git remote add upstream https://github.com/ita-social-projects/GreenCity`
-
-3. Ensure the configuration looks correct:
-
-`git remote -v`
-
-The output should look something like below:
-
-`origin     https://github.com/YOUR_USER_NAME/GreenCity.git (fetch)`
-`origin     https://github.com/YOUR_USER_NAME/GreenCity.git (push)`
-`upstream    https://github.com/ita-social-projects/GreenCity.git (fetch)`
-`upstream    https://github.com/ita-social-projects/GreenCity.git (push)`
-
 ## Running GreenCity locally on your machine
 ### Front-end 
 Clone the front-end part of the project called GreenCityClient using the following `URL https://github.com/ita-social-projects/GreenCityClient.git`
