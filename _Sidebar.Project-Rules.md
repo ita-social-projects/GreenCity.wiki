@@ -1,3 +1,4 @@
++ [Project board](https://github.com/ita-social-projects/GreenCity/wiki/Work-with-Project-board)
 + [Definition of Done](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Definition-of-Done)
 + [Developement Process](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Developement-Process)
 + [Deployment Process](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/Deployment-Process)
