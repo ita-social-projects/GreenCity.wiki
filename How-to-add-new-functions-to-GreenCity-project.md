@@ -1,4 +1,4 @@
-### Follow this guideline if you want to add new functions that will run on the project startup. Also, you can use this approach to make run any SQL files (e.g. SQL-script for populating tables with data).
+### Follow this guideline if you want to add new functions that will run on the project startup. Also you can use this approach to make run any SQL files (e.g. SQL-script for populating tables with data).
 
 ***
 
