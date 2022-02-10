@@ -1,5 +1,5 @@
 
-Інструкція для docker:
+Instructions for docker:
 
 1. Встановити докер
 користувачі віндовс сюди -> https://docs.docker.com/desktop/windows/install/
