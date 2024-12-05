@@ -4,21 +4,25 @@ When naming test methods, we follow a specific convention to ensure clarity and 
 
 ## Format: _featureTestScenario_
 
-**_feature_**: A brief description of the feature or functionality being tested, such as "Is Adult", "Withdraw Money", "Admit Student", etc.
+**_feature_**: A brief description of the feature or functionality being tested, such as "Event Ownership", "Create Habit", "Get Comment", etc.
 
-**_TestScenario_**: A phrase that describes the specific scenario or condition under which the test is being performed, such as "If Age is Less Than 18", "When Account is Invalid", "If Mandatory Fields are Missing", etc.
+**_TestScenario_**: A phrase that describes the specific scenario or condition under which the test is being performed, such as "For Valid Event and User", "With Invalid Habit Data", "For Comment with Valid ID", etc.
 
 
 ## Examples:
 
 **Example methods:**<br>
-boolean isAdult(int age) {...}<br>
-boolean withdrawMoney(BigInteger amount, Account account) {...}<br>
-Student admitStudent(Student student) {...}<br>
+boolean isEventOwner(Event event, User user) {...}<br>
+HabitDto createHabit(HabitCreatioDto habit, User user) {...}<br>
+CommentDto getCommentById(ArticleType type, Long id, UserVO userVO) {...}<br>
 
-**_isNotAnAdultIfAgeLessThan18_**: This test method checks that the isAdult method returns false when the age is less than 18.<br>
-**_failToWithdrawMoneyIfAccountIsInvalid_**: This test method checks that the withdrawMoney method fails or returns an error when the account is invalid.<br>
-**_studentIsNotAdmittedIfMandatoryFieldsAreMissing_**: This test method checks that the admitStudent method returns an error or does not admit the student when mandatory fields are missing.<br><br>
+**_isEventOwnerForValidEventAndUser_**: This test method checks that the isEventOwner method returns true when the user is the valid event owner.<br>
+**_isNotEventOwnerIfUserIsNotCreatedEvent_**: This test method checks that the isEventOwner method returns false when the user is not the valid event owner.<br>
+**_createHabitWithValidDataSucceeds_**: This test method checks that the createHabit method succeeds and returns a valid habit when the habit data is valid.<br>
+**_createHabitWithInvalidDataFails_**: This test method checks that the createHabit method fails or returns an error when the habit data is invalid.<br>
+**_createHabitThrowsNotFoundExceptionIfUserNotFound_**: This test method checks that the createHabit method throws a NotFoundException when the user does not exist.<br>
+**_getCommentByIdReturnsCommentForValidCommentId_**: This test method checks that the getCommentById method returns the correct comment when the comment ID is valid.<br>
+**_getCommentByIdReturnsNullForInvalidCommentId_**: This test method checks that the getCommentById method returns null when the comment ID is invalid.<br><br>
 This convention helps to create clear and concise test method names that accurately describe the feature being tested and the specific scenario or condition under which the test is being performed. It also makes it easier to understand the purpose of each test method and ensures consistency across the test suite.
 
 # Git branches naming
