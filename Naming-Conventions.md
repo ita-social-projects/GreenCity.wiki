@@ -20,3 +20,16 @@ Student admitStudent(Student student) {...}<br>
 **_failToWithdrawMoneyIfAccountIsInvalid_**: This test method checks that the withdrawMoney method fails or returns an error when the account is invalid.<br>
 **_studentIsNotAdmittedIfMandatoryFieldsAreMissing_**: This test method checks that the admitStudent method returns an error or does not admit the student when mandatory fields are missing.<br><br>
 This convention helps to create clear and concise test method names that accurately describe the feature being tested and the specific scenario or condition under which the test is being performed. It also makes it easier to understand the purpose of each test method and ensures consistency across the test suite.
+
+# Git branches naming
+<pre>Prefixes
+ 	- bug
+	- doc       - to add some documentation 
+	- feature
+	- test
+	- migration - for sql scripts
+
+ - Example ->  bug/234/fix-something
+                |   |            |
+            prefix  issue       message
+</pre>
