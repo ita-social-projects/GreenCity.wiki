@@ -10,3 +10,5 @@
 
 [SonarCloud configuration](https://github.com/SoftServe-Social-Projects/GreenCity/wiki/SonarCloud-configuration)
 
+[Naming conventions](https://github.com/ita-social-projects/GreenCity/wiki/Naming-Conventions)
+
