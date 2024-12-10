@@ -8,6 +8,7 @@ When naming test methods, we follow a specific convention to ensure clarity and 
 
 **_TestScenario_**: A phrase that describes the specific scenario or condition under which the test is being performed, such as "For Valid Event and User", "With Invalid Habit Data", "For Comment with Valid ID", etc.
 
+For the end of each method name word _**Test**_ should be added. This convention helps developers quickly identify test methods and other methods in the code while using search, which can save time and not distract.
 
 ## Examples:
 
