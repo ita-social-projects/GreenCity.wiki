@@ -38,3 +38,32 @@ This convention helps to create clear and concise test method names that accurat
                 |   |            |
             prefix  issue       message
 </pre>
+
+
+# Naming Conventions for Translation Fields in Java Classes
+
+## Overview:
+When designing Java classes that include fields for multiple languages, it is important to follow a consistent naming convention that ensures clarity and maintains readability. The convention outlined here specifies how to name fields for different languages (e.g., Ukrainian and English) in translation-related classes.
+Follow the link to standards: [link](https://docs.oracle.com/cd/E13214_01/wli/docs92/xref/xqisocodes.html)
+
+## 1. Field Naming Convention for Translations:
+- **Use language-specific suffixes**: To differentiate between language fields, suffix the field names with the **[codes](https://docs.oracle.com/cd/E13214_01/wli/docs92/xref/xqisocodes.html)**. For example:
+  - **`titleUk`** for the Ukrainian title.
+  - **`titleEn`** for the English title.
+- The two-letter language code (e.g., `Uk` for Ukrainian, `En` for English) should be in **capital letters** for clarity.
+
+## 2. Example Naming Convention:
+In classes like `EventTranslation`, fields representing different languages should follow this pattern:
+
+```java
+public class EventTranslation {
+    private String titleUk;       // Ukrainian title
+    private String titleEn;       // English title
+    private String descriptionUk; // Ukrainian description
+    private String descriptionEn; // English description
+}
+```
+
+## 3.Avoid Using Non-standard Language Codes:
+**Incorrect Examples:**
+* `titleUA` is incorrect. Use Uk for Ukrainian.
